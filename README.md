@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://nagalekha.lovable.app/"><img src="https://img.shields.io/badge/portfolio-nagalekha.lovable.app-0d1117?style=flat-square&labelColor=f78166" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/nagalekha-ramesh/"><img src="https://img.shields.io/badge/linkedin-nagalekha--ramesh-0d1117?style=flat-square&labelColor=0a66c2" alt="LinkedIn"></a>
-  <a href="https://medium.com/@nagalekha2009"><img src="https://img.shields.io/badge/medium-writing-0d1117?style=flat-square&labelColor=444" alt="Medium"></a>
+  <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/substack-daily%20posts-0d1117?style=flat-square&labelColor=ff6719" alt="Substack"></a>
   <a href="mailto:nagalekha2009@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-0d1117?style=flat-square&labelColor=d2a8ff" alt="Email"></a>
 </p>
 
@@ -23,7 +23,44 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Grinding through problems and logging the patterns in [`leetcode-tracker`](https://github.com/Nagalekha/leetcode-tracker)
+- Contributing to open source: **3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom) so far, more in review
+- Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
+
+<br>
+
+### Open source
+
+I pick up real issues in projects people use every day, reproduce them, and send small, well-tested fixes.
+
+| Project | What I changed | Status |
+|:--|:--|:--|
+| [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Spotify covers stopped zooming](https://github.com/extesy/hoverzoom/pull/1874) after Spotify removed the page token the plugin relied on. Rewrote it to get full-size art without the API. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1874?style=flat-square&label=%231874) |
+| | [Added ShopGoodwill support](https://github.com/extesy/hoverzoom/pull/1873) by mapping its thumbnail URLs to the original images. Closes a long-standing user request. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1873?style=flat-square&label=%231873) |
+| | [Added Weidian support](https://github.com/extesy/hoverzoom/pull/1876) by stripping the CDN resize parameters to get the original upload. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1876?style=flat-square&label=%231876) |
+| | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
+| [**NiceGUI**](https://github.com/zauberzeug/nicegui)<br><sub>Python UI framework · 16k★</sub> | [Fixed text inputs showing stale values](https://github.com/zauberzeug/nicegui/pull/6694) when a change handler rewrites what the user typed. Covers six input types, with tests. | ![](https://img.shields.io/github/pulls/detail/state/zauberzeug/nicegui/6694?style=flat-square&label=%236694) |
+
+<sub>[All my open source PRs →](https://github.com/search?q=is%3Apr+author%3ANagalekha+author%3ANagalekhaRamesh+-user%3ANagalekha+-user%3ANagalekhaRamesh+-org%3Anagalekha-ramesh-csye6225+-user%3AKetanKeshava&type=pullrequests&s=created&o=desc)</sub>
+
+<br>
+
+### Writing
+
+<table>
+<tr>
+<td>
+
+I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.substack.com/)**, one post a day, across five tracks: **AI, React, JavaScript, Python and Node.js**. Each post starts from a real bug or question, runs real code, and ends with something you can build. Each track ends in a portfolio project, from an AI study-planner agent to a FastAPI campus marketplace.
+
+**Latest posts**
+- [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because): my to-do app said "4 items left" with two tasks on screen
+- [AI, ML, Deep Learning: I Finally Get the Difference](https://nagalekharamesh.substack.com/p/ai-ml-deep-learning-i-finally-get): starting the AI series from the very bottom
+
+<a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
+
+</td>
+</tr>
+</table>
 
 <br>
 
@@ -114,7 +151,7 @@ Plus LangChain, Bedrock, Hugging Face, PyTorch for the AI side, and Splunk, Dyna
 
 ### Elsewhere
 
-Back in undergrad, I co-authored a paper at **IEEE CONECCT 2021** on predicting mortality in cardiovascular patients with ensemble learning. These days I write occasionally on [Medium](https://medium.com/@nagalekha2009) and I'm always up for a hackathon.
+Back in undergrad, I co-authored a paper at **IEEE CONECCT 2021** on predicting mortality in cardiovascular patients with ensemble learning. These days I write daily on [Substack](https://nagalekharamesh.substack.com/), now and then on [Medium](https://medium.com/@nagalekha2009), and I'm always up for a hackathon.
 
 If you're building something interesting in AI tooling, reliability, or anything 0 → 1, I'd like to hear about it. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/nagalekha-ramesh/).
 
