@@ -1,0 +1,30 @@
+{
+  "authors": [
+    "Nagalekha",
+    "NagalekhaRamesh"
+  ],
+  "exclude": [
+    "user:Nagalekha",
+    "user:NagalekhaRamesh",
+    "org:nagalekha-ramesh-csye6225",
+    "user:KetanKeshava",
+    "org:aed5100"
+  ],
+  "min_stars": 20,
+  "substack_feed": "https://nagalekharamesh.substack.com/feed",
+  "max_posts": 5,
+  "names": {
+    "zauberzeug/nicegui": "NiceGUI"
+  },
+  "repos": {
+    "extesy/hoverzoom": "Chrome extension",
+    "zauberzeug/nicegui": "Python UI framework"
+  },
+  "prs": {
+    "extesy/hoverzoom#1874": "[[Spotify covers stopped zooming]] after Spotify removed the page token the plugin relied on. Rewrote it to get full-size art without the API.",
+    "extesy/hoverzoom#1873": "[[Added ShopGoodwill support]] by mapping its thumbnail URLs to the original images. Closes a long-standing user request.",
+    "extesy/hoverzoom#1876": "[[Added Weidian support]] by stripping the CDN resize parameters to get the original upload.",
+    "extesy/hoverzoom#1878": "[[Added Bid416 support]] for full-size auction lot photos.",
+    "zauberzeug/nicegui#6694": "[[Fixed text inputs showing stale values]] when a change handler rewrites what the user typed. Covers six input types, with tests."
+  }
+}

@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: **3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom) so far, more in review
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 2 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
@@ -31,6 +31,8 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 ### Open source
 
 I pick up real issues in projects people use every day, reproduce them, and send small, well-tested fixes.
+
+<!-- OSS-TABLE:START -->
 
 | Project | What I changed | Status |
 |:--|:--|:--|
@@ -40,7 +42,9 @@ I pick up real issues in projects people use every day, reproduce them, and send
 | | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
 | [**NiceGUI**](https://github.com/zauberzeug/nicegui)<br><sub>Python UI framework · 16k★</sub> | [Fixed text inputs showing stale values](https://github.com/zauberzeug/nicegui/pull/6694) when a change handler rewrites what the user typed. Covers six input types, with tests. | ![](https://img.shields.io/github/pulls/detail/state/zauberzeug/nicegui/6694?style=flat-square&label=%236694) |
 
-<sub>[All my open source PRs →](https://github.com/search?q=is%3Apr+author%3ANagalekha+author%3ANagalekhaRamesh+-user%3ANagalekha+-user%3ANagalekhaRamesh+-org%3Anagalekha-ramesh-csye6225+-user%3AKetanKeshava&type=pullrequests&s=created&o=desc)</sub>
+<!-- OSS-TABLE:END -->
+
+<sub>Updated automatically every hour · [All my open source PRs →](https://github.com/search?q=is%3Apr+author%3ANagalekha+author%3ANagalekhaRamesh+-user%3ANagalekha+-user%3ANagalekhaRamesh+-org%3Anagalekha-ramesh-csye6225+-user%3AKetanKeshava+-org%3Aaed5100&type=pullrequests&s=created&o=desc)</sub>
 
 <br>
 
