@@ -36,10 +36,10 @@ I pick up real issues in projects people use every day, reproduce them, and send
 
 | Project | What I changed | Status |
 |:--|:--|:--|
-| [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Spotify covers stopped zooming](https://github.com/extesy/hoverzoom/pull/1874) after Spotify removed the page token the plugin relied on. Rewrote it to get full-size art without the API. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1874?style=flat-square&label=%231874) |
-| | [Added ShopGoodwill support](https://github.com/extesy/hoverzoom/pull/1873) by mapping its thumbnail URLs to the original images. Closes a long-standing user request. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1873?style=flat-square&label=%231873) |
-| | [Added Weidian support](https://github.com/extesy/hoverzoom/pull/1876) by stripping the CDN resize parameters to get the original upload. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1876?style=flat-square&label=%231876) |
-| | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
+| [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
+|  | [Added Weidian support](https://github.com/extesy/hoverzoom/pull/1876) by stripping the CDN resize parameters to get the original upload. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1876?style=flat-square&label=%231876) |
+|  | [Spotify covers stopped zooming](https://github.com/extesy/hoverzoom/pull/1874) after Spotify removed the page token the plugin relied on. Rewrote it to get full-size art without the API. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1874?style=flat-square&label=%231874) |
+|  | [Added ShopGoodwill support](https://github.com/extesy/hoverzoom/pull/1873) by mapping its thumbnail URLs to the original images. Closes a long-standing user request. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1873?style=flat-square&label=%231873) |
 | [**NiceGUI**](https://github.com/zauberzeug/nicegui)<br><sub>Python UI framework · 16k★</sub> | [Fixed text inputs showing stale values](https://github.com/zauberzeug/nicegui/pull/6694) when a change handler rewrites what the user typed. Covers six input types, with tests. | ![](https://img.shields.io/github/pulls/detail/state/zauberzeug/nicegui/6694?style=flat-square&label=%236694) |
 
 <!-- OSS-TABLE:END -->
