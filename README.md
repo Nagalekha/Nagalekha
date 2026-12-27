@@ -55,7 +55,6 @@ I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.sub
 **Latest posts**
 <!-- SUBSTACK-POSTS:START -->
 - [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because)
-- [AI, ML, Deep Learning: I Finally Get the Difference](https://nagalekharamesh.substack.com/p/ai-ml-deep-learning-i-finally-get)
 <!-- SUBSTACK-POSTS:END -->
 
 <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
