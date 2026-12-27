@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 3 more in review<!-- OSS-SUMMARY:END -->
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 4 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
@@ -36,6 +36,7 @@ I pick up real issues in projects people use every day, reproduce them, and send
 
 | Project | What I changed | Status |
 |:--|:--|:--|
+| [**qiskit**](https://github.com/Qiskit/qiskit)<br><sub>Python · 8.1k★</sub> | [Respect loose constraints in transpile when dt is given](https://github.com/Qiskit/qiskit/pull/17939). When `transpile` or `generate_preset_pass_manager` gets a `backend` and `dt`, it took the path that copies the backend target and only changes `dt`. | ![](https://img.shields.io/github/pulls/detail/state/Qiskit/qiskit/17939?style=flat-square&label=%2317939) |
 | [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added LiveChart.me support](https://github.com/extesy/hoverzoom/pull/1879) for full-size anime posters and streaming logos, by swapping each image's small variant for the large one. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1879?style=flat-square&label=%231879) |
 |  | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
 |  | [Added Weidian support](https://github.com/extesy/hoverzoom/pull/1876) by stripping the CDN resize parameters to get the original upload. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1876?style=flat-square&label=%231876) |
