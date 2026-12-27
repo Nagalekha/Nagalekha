@@ -22,3 +22,7 @@ jobs:
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
           commit_message: "Update latest Substack posts"
+          user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          accept_header: "application/rss+xml, application/xml, text/xml, */*"
+          retry_count: 3
+          retry_wait_time: 10
