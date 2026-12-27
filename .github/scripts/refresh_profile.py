@@ -93,7 +93,7 @@ def first_prose(text):
         para = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", para)                  # images
         para = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", para)               # links -> text
         para = re.sub(r"(\*\*|__)", "", para)                                 # bold
-        para = re.sub(r"\b(fix(es|ed)?|close[sd]?|resolve[sd]?|see|part of)\s+#\d+\.?", " ", para, flags=re.I)
+        para = re.sub(r"\b(fix(es|ed)?|close[sd]?|resolve[sd]?|see|part of)\s+#\d+(\s*\([^)]*\))?\.?", " ", para, flags=re.I)
         para = re.sub(r"^\s*([-*>]|\d+\.)\s+", " ", para, flags=re.M)
         para = re.sub(r"\s+", " ", para).strip()
         if len(para.split()) >= 6:

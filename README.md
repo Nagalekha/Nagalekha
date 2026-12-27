@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 2 more in review<!-- OSS-SUMMARY:END -->
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 3 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
@@ -36,7 +36,8 @@ I pick up real issues in projects people use every day, reproduce them, and send
 
 | Project | What I changed | Status |
 |:--|:--|:--|
-| [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
+| [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added LiveChart.me support](https://github.com/extesy/hoverzoom/pull/1879) for full-size anime posters and streaming logos, by swapping each image's small variant for the large one. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1879?style=flat-square&label=%231879) |
+|  | [Added Bid416 support](https://github.com/extesy/hoverzoom/pull/1878) for full-size auction lot photos. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1878?style=flat-square&label=%231878) |
 |  | [Added Weidian support](https://github.com/extesy/hoverzoom/pull/1876) by stripping the CDN resize parameters to get the original upload. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1876?style=flat-square&label=%231876) |
 |  | [Spotify covers stopped zooming](https://github.com/extesy/hoverzoom/pull/1874) after Spotify removed the page token the plugin relied on. Rewrote it to get full-size art without the API. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1874?style=flat-square&label=%231874) |
 |  | [Added ShopGoodwill support](https://github.com/extesy/hoverzoom/pull/1873) by mapping its thumbnail URLs to the original images. Closes a long-standing user request. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1873?style=flat-square&label=%231873) |
@@ -67,6 +68,22 @@ I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.sub
 </td>
 </tr>
 </table>
+
+<br>
+
+### Building in public
+
+Each Substack track ends in a real project that I build post by post, from an empty folder to deployed. The code goes up here as each series reaches it.
+
+| Project | Track | What it is | Lands |
+|:--|:--|:--|:--|
+| **Cohort** | AI · *Zero to Agent* | A study-planner agent for students that reads deadlines and calendars, remembers what you've submitted, streams its answers and stays under a cost budget. Built evals-first. <br><sub>Python · tool calling · memory · eval harness</sub> | Apr–May 2027 |
+| **Pickup** | React · *React, Slowly* | An app for finding and joining pickup games nearby, with auth, big validated forms and preview deploys for every branch. <br><sub>React · TypeScript · TanStack Query · react-hook-form · Zod</sub> | Apr–May 2027 |
+| **Swapshelf** | Python · *Python, Properly* | A campus marketplace API for swapping textbooks and gear, with JWT auth, live chat over websockets, tests, and an LLM step with proper retries. <br><sub>FastAPI · SQLModel · WebSockets · pytest</sub> | Apr–May 2027 |
+| **A tiny reactive library** | JS · *Under the Hood JS* | Signals, effects and DOM rendering written from scratch, followed by my own test runner and bundler to go with them. <br><sub>Vanilla JavaScript · no dependencies</sub> | Apr–Jul 2027 |
+| **A production Node backend** | Node · *Server Side Notes* | The unglamorous work that keeps a backend alive: job queues, distributed tracing, load tests and hunting down a memory leak. <br><sub>Node · BullMQ · OpenTelemetry · heap snapshots</sub> | Apr–Jul 2027 |
+
+<sub>Follow along on [Substack](https://nagalekharamesh.substack.com/) to see each one come together.</sub>
 
 <br>
 
