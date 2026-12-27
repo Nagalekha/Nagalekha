@@ -53,8 +53,10 @@ I pick up real issues in projects people use every day, reproduce them, and send
 I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.substack.com/)**, one post a day, across five tracks: **AI, React, JavaScript, Python and Node.js**. Each post starts from a real bug or question, runs real code, and ends with something you can build. Each track ends in a portfolio project, from an AI study-planner agent to a FastAPI campus marketplace.
 
 **Latest posts**
-- [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because): my to-do app said "4 items left" with two tasks on screen
-- [AI, ML, Deep Learning: I Finally Get the Difference](https://nagalekharamesh.substack.com/p/ai-ml-deep-learning-i-finally-get): starting the AI series from the very bottom
+<!-- SUBSTACK-POSTS:START -->
+- [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because)
+- [AI, ML, Deep Learning: I Finally Get the Difference](https://nagalekharamesh.substack.com/p/ai-ml-deep-learning-i-finally-get)
+<!-- SUBSTACK-POSTS:END -->
 
 <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
 
