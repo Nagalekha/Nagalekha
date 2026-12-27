@@ -5,7 +5,8 @@
 - OSS-SUMMARY:    one-line count used in "Right now"
 
 Hand-written PR descriptions and project blurbs live in .github/profile-data.json.
-A PR without a note there is listed with its title.
+A PR without a note there gets one written from its own description: the linked
+title, plus the first sentence of its summary when that adds something.
 """
 
 import json
@@ -74,6 +75,54 @@ def stars(n):
     return f"{n}★"
 
 
+def clean_title(title):
+    t = title.strip()
+    t = re.sub(r"^[a-z]+(\([^)]*\))?!?:\s*", "", t)                          # "docs(dom): ", "fix: "
+    t = re.sub(r"[,;]?\s*\(?(fix(es|ed)?|close[sd]?|resolve[sd]?)?\s*#\d+\)?\s*$", "", t, flags=re.I)
+    t = t.rstrip(" .")
+    return t[:1].upper() + t[1:]
+
+
+def first_prose(text):
+    """First paragraph that reads like a sentence, not a template field or checklist."""
+    for para in re.split(r"\n\s*\n", text):
+        if re.search(r"\[[ xX]\]", para) or re.match(r"\s*[\w /()-]{1,30}:\s", para):
+            continue
+        if re.search(r"AI-generated|disclos|checklist|pull request template|thank you for|changes proposed|this pull request (adds|does|will)", para, re.I):
+            continue
+        para = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", para)                  # images
+        para = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", para)               # links -> text
+        para = re.sub(r"(\*\*|__)", "", para)                                 # bold
+        para = re.sub(r"\b(fix(es|ed)?|close[sd]?|resolve[sd]?|see|part of)\s+#\d+\.?", " ", para, flags=re.I)
+        para = re.sub(r"^\s*([-*>]|\d+\.)\s+", " ", para, flags=re.M)
+        para = re.sub(r"\s+", " ", para).strip()
+        if len(para.split()) >= 6:
+            return para
+    return ""
+
+
+def describe(title, body, limit=170):
+    """Write a one-line note from a PR's title and description."""
+    title = clean_title(title)
+    text = body or ""
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)                         # template comments
+    text = re.sub(r"```.*?```", " ", text, flags=re.S)                          # code blocks
+    # Prefer the section under a Summary / Motivation / Description heading
+    m = re.search(r"^#{1,6}\s*(summary|motivation|description|what|why)[^\n]*\n(.*?)(?=^#{1,6}\s|\Z)",
+                  text, flags=re.S | re.M | re.I)
+    text = m.group(2) if m else re.sub(r"^#{1,6}[^\n]*$", "\n", text, flags=re.M)
+    para = first_prose(text)
+    sentence = re.split(r"(?<=[.!?])\s+(?=[A-Z`])", para, maxsplit=1)[0].rstrip(":") if para else ""
+    if len(sentence) > limit:
+        sentence = sentence[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    words = lambda t: {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 3}
+    if sentence and len(words(sentence) - words(title)) >= 3:
+        if not sentence.endswith((".", "!", "?", "…")):
+            sentence += "."
+        return f"[[{title}]]. {sentence}"
+    return f"[[{title}]]"
+
+
 def open_source(cfg):
     q = " ".join(["is:pr"] + [f"author:{a}" for a in cfg["authors"]] + [f"-{x}" for x in cfg["exclude"]])
     items = gh("/search/issues", {"q": q, "per_page": 100, "sort": "created", "order": "desc"})["items"]
@@ -84,7 +133,7 @@ def open_source(cfg):
         merged = bool(it.get("pull_request", {}).get("merged_at"))
         if it["state"] == "closed" and not merged:
             continue  # closed without merging: leave it off the profile
-        prs.append({"repo": repo, "number": it["number"], "title": it["title"],
+        prs.append({"repo": repo, "number": it["number"], "title": it["title"], "body": it.get("body"),
                     "url": it["html_url"], "merged": merged})
 
     # Group by repo, newest activity first (search results are already newest first)
@@ -108,7 +157,7 @@ def open_source(cfg):
         project = f"[**{name}**](https://github.com/{repo})<br><sub>{blurb} · {stars(info['stargazers_count'])}</sub>"
         for i, pr in enumerate(repo_prs):
             key = f"{repo}#{pr['number']}"
-            note = cfg["prs"].get(key) or f"[[{pr['title']}]]"
+            note = cfg["prs"].get(key) or describe(pr["title"], pr["body"])
             note = re.sub(r"\[\[(.+?)\]\]", lambda m: f"[{m.group(1)}]({pr['url']})", note).replace("|", "\\|")
             owner, rname = repo.split("/")
             badge = (f"![](https://img.shields.io/github/pulls/detail/state/{owner}/{rname}/{pr['number']}"
