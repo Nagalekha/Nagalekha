@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: <!-- OSS-SUMMARY:START -->**3 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 4 more in review<!-- OSS-SUMMARY:END -->
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**5 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 2 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
