@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: <!-- OSS-SUMMARY:START -->**5 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 5 more in review<!-- OSS-SUMMARY:END -->
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**5 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 17 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
@@ -36,8 +36,20 @@ I pick up real issues in projects people use every day, reproduce them, and send
 
 | Project | What I changed | Status |
 |:--|:--|:--|
+| [**std**](https://github.com/denoland/std)<br><sub>TypeScript · 3.6k★</sub> | [Accept decimal numbers with an explicit !!int tag](https://github.com/denoland/std/pull/7415). `parse()` throws for any decimal number tagged `!!int`, even though the same value without the tag parses fine. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7415?style=flat-square&label=%237415) |
+|  | [Keep the root in windows.dirname() for forward-slash paths](https://github.com/denoland/std/pull/7414). `windows.dirname()` strips the trailing `/` of a root when the path uses forward slashes. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7414?style=flat-square&label=%237414) |
+| [**deno**](https://github.com/denoland/deno)<br><sub>Rust · 109k★</sub> | [Match Node's error message for invalid process.exitCode](https://github.com/denoland/deno/pull/37488). Setting `process.exitCode` or calling `process.exit()` with a value that is not a number throws `ERR_INVALID_ARG_TYPE`, which is right, but the message says `must be… | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37488?style=flat-square&label=%2337488) |
+|  | [Escape lone surrogates when inspecting strings](https://github.com/denoland/deno/pull/37487). `Deno.inspect` and `node:util.inspect` replace unpaired UTF-16 surrogates in strings with U+FFFD. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37487?style=flat-square&label=%2337487) |
+|  | [Don't print an own Symbol.toStringTag twice in inspect](https://github.com/denoland/deno/pull/37486). If an object has `Symbol.toStringTag` as its own enumerable property, `Deno.inspect` and `node:util.inspect` print the tag twice: once as the `Object [Tag]` prefix and… | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37486?style=flat-square&label=%2337486) |
+|  | [Set Node error codes for invalid cipher key and IV](https://github.com/denoland/deno/pull/37485). `crypto.createCipheriv` throws for an invalid key length, IV or auth tag length, but the error has no `code`. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37485?style=flat-square&label=%2337485) |
+|  | [Implement util.types.isExternal](https://github.com/denoland/deno/pull/37484). `util.types.isExternal` was missing from `node:util`, so calling it threw `TypeError: util.types.isExternal is not a function`. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37484?style=flat-square&label=%2337484) |
+|  | [Support numericSeparator in util.inspect](https://github.com/denoland/deno/pull/37483). `util.inspect()` and `util.formatWithOptions()` from `node:util` ignored the `numericSeparator` option. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37483?style=flat-square&label=%2337483) |
+|  | [Wrap symbol keys in brackets in util.inspect](https://github.com/denoland/deno/pull/37482). `util.inspect()` from `node:util` printed symbol keys without brackets. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37482?style=flat-square&label=%2337482) |
+|  | [Throw ERR_INVALID_BUFFER_SIZE from Buffer swap methods](https://github.com/denoland/deno/pull/37480). `buf.swap16()`, `swap32()` and `swap64()` threw a plain `RangeError` when the buffer length is not a multiple of the word size, so `err.code` was `undefined`. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37480?style=flat-square&label=%2337480) |
+|  | [Apply maxArrayLength to Set and Map in util.inspect](https://github.com/denoland/deno/pull/37478). `util.inspect()` from `node:util` ignored `maxArrayLength` for `Set` and `Map`, so every entry was printed. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37478?style=flat-square&label=%2337478) |
+|  | [Don't leak internal fields from url.urlToHttpOptions](https://github.com/denoland/deno/pull/37477). `url.urlToHttpOptions()` behaved differently from Node.js in two ways. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37477?style=flat-square&label=%2337477) |
+|  | [Keep ";" and "=" in quoted multipart names and filenames](https://github.com/denoland/deno/pull/37465). `parseContentDisposition` split the `Content-Disposition` header on every `;` and then every `=`, including the ones inside quoted values. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37465?style=flat-square&label=%2337465) |
 | [**core**](https://github.com/home-assistant/core)<br><sub>Python · 93k★</sub> | [Spread Mill statistics requests over the hour](https://github.com/home-assistant/core/pull/200264). All Mill installations fetched statistics from the Mill API at exactly one minute past the hour, so the API often answered with 503 or 429 at that time. | ![](https://img.shields.io/github/pulls/detail/state/home-assistant/core/200264?style=flat-square&label=%23200264) |
-| [**deno**](https://github.com/denoland/deno)<br><sub>Rust · 109k★</sub> | [Keep ";" and "=" in quoted multipart names and filenames](https://github.com/denoland/deno/pull/37465). `parseContentDisposition` split the `Content-Disposition` header on every `;` and then every `=`, including the ones inside quoted values. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37465?style=flat-square&label=%2337465) |
 | [**qiskit**](https://github.com/Qiskit/qiskit)<br><sub>Python · 8.1k★</sub> | [Clamp only rounding errors in XXDecomposer's safe_arccos](https://github.com/Qiskit/qiskit/pull/17958). safe_arccos clamped arguments up to 0.005 outside [-1, 1] to 0 or pi. xx_circuit_step relies on a NaN to reject Weyl reflections and shifts without a solution, so such a… | ![](https://img.shields.io/github/pulls/detail/state/Qiskit/qiskit/17958?style=flat-square&label=%2317958) |
 |  | [Respect loose constraints in transpile when dt is given](https://github.com/Qiskit/qiskit/pull/17939). When `transpile` or `generate_preset_pass_manager` gets a `backend` and `dt`, it took the path that copies the backend target and only changes `dt`. | ![](https://img.shields.io/github/pulls/detail/state/Qiskit/qiskit/17939?style=flat-square&label=%2317939) |
 | [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added LiveChart.me support](https://github.com/extesy/hoverzoom/pull/1879) for full-size anime posters and streaming logos, by swapping each image's small variant for the large one. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1879?style=flat-square&label=%231879) |
@@ -63,11 +75,11 @@ I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.sub
 
 **Latest posts**
 <!-- SUBSTACK-POSTS:START -->
+- [How Machines Actually Learn, and Why My Loss Hit Infinity](https://nagalekharamesh.substack.com/p/how-machines-learn-the-training-loop)
 - [What Node.js Actually Is (and How One CSV Export Froze My Server)](https://nagalekharamesh.substack.com/p/nodejs-is-not-a-language-and-that)
 - [What Python Does When You Hit Run (and Why __pycache__ Exists)](https://nagalekharamesh.substack.com/p/what-happens-when-you-hit-run-on)
 - [The Loop That Printed 3 Three Times, and How JavaScript Really Runs](https://nagalekharamesh.substack.com/p/what-actually-happens-when-javascript)
 - [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because)
-- [AI, ML, Deep Learning: I Finally Get the Difference](https://nagalekharamesh.substack.com/p/ai-ml-deep-learning-i-finally-get)
 <!-- SUBSTACK-POSTS:END -->
 
 <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
