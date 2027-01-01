@@ -23,7 +23,7 @@ I finished my **MS in Software Engineering at Northeastern** in December 2025 (3
 
 - Site Reliability Engineer at **SS&C Technologies** (Waltham, MA), building internal AI tools for incident response
 - Running engineering at **Ticketdude**, which is live and in production
-- Contributing to open source: <!-- OSS-SUMMARY:START -->**5 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 23 more in review<!-- OSS-SUMMARY:END -->
+- Contributing to open source: <!-- OSS-SUMMARY:START -->**5 PRs merged** into [hoverzoom](https://github.com/extesy/hoverzoom), 27 more in review<!-- OSS-SUMMARY:END -->
 - Writing a post a day on [Substack](https://nagalekharamesh.substack.com/), learning in public across AI, React, JavaScript, Python and Node.js
 
 <br>
@@ -36,7 +36,11 @@ I pick up real issues in projects people use every day, reproduce them, and send
 
 | Project | What I changed | Status |
 |:--|:--|:--|
-| [**std**](https://github.com/denoland/std)<br><sub>TypeScript · 3.6k★</sub> | [Parse Partitioned, SameSite case and whitespace in getSetCookies()](https://github.com/denoland/std/pull/7420) | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7420?style=flat-square&label=%237420) |
+| [**std**](https://github.com/denoland/std)<br><sub>TypeScript · 3.6k★</sub> | [Don't write a decimal point for %f and %e with a precision of 0](https://github.com/denoland/std/pull/7424). With a precision of 0, `%f` and `%e` wrote a decimal point with no digits after it. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7424?style=flat-square&label=%237424) |
+|  | [Treat `]` right after `[` or `[!` as a literal in globToRegExp()](https://github.com/denoland/std/pull/7423). In POSIX and bash globs, a `]` that comes right after `[` or `[!` is a literal character and does not close the bracket expression. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7423?style=flat-square&label=%237423) |
+|  | [Ignore the stack trace when comparing errors in equal()](https://github.com/denoland/std/pull/7422). `equal()` (and so `assertEquals()`) compares every own and inherited property of non-plain objects, which for errors includes `stack`. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7422?style=flat-square&label=%237422) |
+|  | [Accept v8 and Max UUIDs in validate()](https://github.com/denoland/std/pull/7421). `validate()` rejected two kinds of UUID defined by RFC 9562. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7421?style=flat-square&label=%237421) |
+|  | [Parse Partitioned, SameSite case and whitespace in getSetCookies()](https://github.com/denoland/std/pull/7420) | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7420?style=flat-square&label=%237420) |
 |  | [Reject duplicate keys](https://github.com/denoland/std/pull/7419). `parse()` accepts TOML that defines the same key twice and keeps the last value. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7419?style=flat-square&label=%237419) |
 |  | [Expand undefined variables to an empty string](https://github.com/denoland/std/pull/7418). When an unquoted value references a variable that is not defined, has no default, and is not in the environment, `parse()` inserts the text `undefined`. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7418?style=flat-square&label=%237418) |
 |  | [Accept decimal numbers with an explicit !!int tag](https://github.com/denoland/std/pull/7415). `parse()` throws for any decimal number tagged `!!int`, even though the same value without the tag parses fine. | ![](https://img.shields.io/github/pulls/detail/state/denoland/std/7415?style=flat-square&label=%237415) |
@@ -55,7 +59,7 @@ I pick up real issues in projects people use every day, reproduce them, and send
 |  | [Apply maxArrayLength to Set and Map in util.inspect](https://github.com/denoland/deno/pull/37478). `util.inspect()` from `node:util` ignored `maxArrayLength` for `Set` and `Map`, so every entry was printed. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37478?style=flat-square&label=%2337478) |
 |  | [Don't leak internal fields from url.urlToHttpOptions](https://github.com/denoland/deno/pull/37477). `url.urlToHttpOptions()` behaved differently from Node.js in two ways. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37477?style=flat-square&label=%2337477) |
 |  | [Keep ";" and "=" in quoted multipart names and filenames](https://github.com/denoland/deno/pull/37465). `parseContentDisposition` split the `Content-Disposition` header on every `;` and then every `=`, including the ones inside quoted values. | ![](https://img.shields.io/github/pulls/detail/state/denoland/deno/37465?style=flat-square&label=%2337465) |
-| [**core**](https://github.com/home-assistant/core)<br><sub>Python · 93k★</sub> | [Spread Mill statistics requests over the hour](https://github.com/home-assistant/core/pull/200264). All Mill installations fetched statistics from the Mill API at exactly one minute past the hour, so the API often answered with 503 or 429 at that time. | ![](https://img.shields.io/github/pulls/detail/state/home-assistant/core/200264?style=flat-square&label=%23200264) |
+| [**core**](https://github.com/home-assistant/core)<br><sub>Python · 94k★</sub> | [Spread Mill statistics requests over minutes 3–11 of the hour](https://github.com/home-assistant/core/pull/200264). All Mill installations fetched statistics at the same minute every hour, which caused bursts of requests to the Mill API and led to 503 errors and 429 rate-limit… | ![](https://img.shields.io/github/pulls/detail/state/home-assistant/core/200264?style=flat-square&label=%23200264) |
 | [**qiskit**](https://github.com/Qiskit/qiskit)<br><sub>Python · 8.1k★</sub> | [Clamp only rounding errors in XXDecomposer's safe_arccos](https://github.com/Qiskit/qiskit/pull/17958). safe_arccos clamped arguments up to 0.005 outside [-1, 1] to 0 or pi. xx_circuit_step relies on a NaN to reject Weyl reflections and shifts without a solution, so such a… | ![](https://img.shields.io/github/pulls/detail/state/Qiskit/qiskit/17958?style=flat-square&label=%2317958) |
 |  | [Respect loose constraints in transpile when dt is given](https://github.com/Qiskit/qiskit/pull/17939). When `transpile` or `generate_preset_pass_manager` gets a `backend` and `dt`, it took the path that copies the backend target and only changes `dt`. | ![](https://img.shields.io/github/pulls/detail/state/Qiskit/qiskit/17939?style=flat-square&label=%2317939) |
 | [**hoverzoom**](https://github.com/extesy/hoverzoom)<br><sub>Chrome extension · 2.1k★</sub> | [Added LiveChart.me support](https://github.com/extesy/hoverzoom/pull/1879) for full-size anime posters and streaming logos, by swapping each image's small variant for the large one. | ![](https://img.shields.io/github/pulls/detail/state/extesy/hoverzoom/1879?style=flat-square&label=%231879) |
@@ -81,11 +85,11 @@ I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.sub
 
 **Latest posts**
 <!-- SUBSTACK-POSTS:START -->
+- [React Components and Props, Explained by One Brown Button](https://nagalekharamesh.substack.com/p/components-and-props-thinking-in)
 - [How Machines Actually Learn, and Why My Loss Hit Infinity](https://nagalekharamesh.substack.com/p/how-machines-learn-the-training-loop)
 - [What Node.js Actually Is (and How One CSV Export Froze My Server)](https://nagalekharamesh.substack.com/p/nodejs-is-not-a-language-and-that)
 - [What Python Does When You Hit Run (and Why __pycache__ Exists)](https://nagalekharamesh.substack.com/p/what-happens-when-you-hit-run-on)
 - [The Loop That Printed 3 Three Times, and How JavaScript Really Runs](https://nagalekharamesh.substack.com/p/what-actually-happens-when-javascript)
-- [Why React Exists (Hint: It's Not the Virtual DOM)](https://nagalekharamesh.substack.com/p/why-react-exists-its-not-because)
 <!-- SUBSTACK-POSTS:END -->
 
 <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
