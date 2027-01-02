@@ -85,11 +85,11 @@ I'm writing a **beginner-to-pro series on [Substack](https://nagalekharamesh.sub
 
 **Latest posts**
 <!-- SUBSTACK-POSTS:START -->
+- [Scope, Hoisting and Closures, Explained by One Word That Fixed My Bug](https://nagalekharamesh.substack.com/p/scope-hoisting-and-closures)
 - [React Components and Props, Explained by One Brown Button](https://nagalekharamesh.substack.com/p/components-and-props-thinking-in)
 - [How Machines Actually Learn, and Why My Loss Hit Infinity](https://nagalekharamesh.substack.com/p/how-machines-learn-the-training-loop)
 - [What Node.js Actually Is (and How One CSV Export Froze My Server)](https://nagalekharamesh.substack.com/p/nodejs-is-not-a-language-and-that)
 - [What Python Does When You Hit Run (and Why __pycache__ Exists)](https://nagalekharamesh.substack.com/p/what-happens-when-you-hit-run-on)
-- [The Loop That Printed 3 Three Times, and How JavaScript Really Runs](https://nagalekharamesh.substack.com/p/what-actually-happens-when-javascript)
 <!-- SUBSTACK-POSTS:END -->
 
 <a href="https://nagalekharamesh.substack.com/"><img src="https://img.shields.io/badge/Read%20%26%20subscribe-nagalekharamesh.substack.com-ff6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read on Substack"></a>
